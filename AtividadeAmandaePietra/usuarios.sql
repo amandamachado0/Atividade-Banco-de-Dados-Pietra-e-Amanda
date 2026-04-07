@@ -1,0 +1,3 @@
+CREATE ROLE academico_user LOGIN PASSWORD '123';
+CREATE ROLE financeiro_user LOGIN PASSWORD '123';
+CREATE ROLE suporte_user LOGIN PASSWORD '123';
